@@ -1,7 +1,3 @@
 get the user data from  
 proceess th data
 get the job done 
-
-experimental value
-
-creater an vathar
